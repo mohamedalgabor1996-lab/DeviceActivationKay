@@ -16,5 +16,11 @@
         "key": "0510413394",
         "expirydate": "30-12-2027",
         "Allowoffline": false
+    },
+      {
+        "device_id": "91689216eedd9d9e",
+        "key": "Aa123123",
+        "expirydate": "15-06-2027",
+        "Allowoffline": false
     }, 
 ]
