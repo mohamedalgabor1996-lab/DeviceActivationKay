@@ -10,5 +10,11 @@
         "key": "0510413394",
         "expirydate": "30-12-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "639978c6e8280403",
+        "key": "gueQV3VLKw",
+        "expirydate": "20-12-2027",
+        "Allowoffline": true
     }
 ]
